@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "updated": "09:48",
+ "updated": "10:11",
  "tasks": [
   {
    "name": "[Muse] 科研论文每日追踪",
@@ -11,8 +11,8 @@
   {
    "name": "[Muse] QX资源每日推送",
    "time": "08:00",
-   "status": "pending",
-   "note": ""
+   "status": "done",
+   "note": "已推5条并同步README"
   },
   {
    "name": "[Muse] Hawkmail每日检查",
@@ -24,7 +24,7 @@
    "name": "[Muse] linux.do每日巡检",
    "time": "00/08/12/19",
    "status": "doing",
-   "note": "深夜+早场完成"
+   "note": "深夜+早场完成，午场12:00待跑"
   },
   {
    "name": "[Muse] NodeLoc每日三场",
@@ -35,20 +35,20 @@
   {
    "name": "[GitHub] 自动签到",
    "time": "08:35起",
-   "status": "pending",
-   "note": ""
+   "status": "doing",
+   "note": "主跑时段已过，10:52兜底待跑"
   },
   {
    "name": "[Muse] 投稿状态每日检查",
    "time": "09:23",
-   "status": "pending",
-   "note": ""
+   "status": "done",
+   "note": "三稿无变化"
   },
   {
    "name": "[Muse] 宁夏大学博士盯守",
    "time": "08:48",
-   "status": "pending",
-   "note": ""
+   "status": "done",
+   "note": "无新通知"
   },
   {
    "name": "[Muse] 学习通课堂活动",
