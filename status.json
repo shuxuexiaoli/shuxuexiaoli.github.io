@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-13",
+ "updated": "09:48",
+ "tasks": [
+  {
+   "name": "[Muse] 科研论文每日追踪",
+   "time": "07:00",
+   "status": "done",
+   "note": "新增10篇"
+  },
+  {
+   "name": "[Muse] QX资源每日推送",
+   "time": "08:00",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "name": "[Muse] Hawkmail每日检查",
+   "time": "08:00",
+   "status": "done",
+   "note": "新邮件1封已推QQ"
+  },
+  {
+   "name": "[Muse] linux.do每日巡检",
+   "time": "00/08/12/19",
+   "status": "doing",
+   "note": "深夜+早场完成"
+  },
+  {
+   "name": "[Muse] NodeLoc每日三场",
+   "time": "08:40/14:40/20:40",
+   "status": "doing",
+   "note": "早场完成 声望18"
+  },
+  {
+   "name": "[GitHub] 自动签到",
+   "time": "08:35起",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "name": "[Muse] 投稿状态每日检查",
+   "time": "09:23",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "name": "[Muse] 宁夏大学博士盯守",
+   "time": "08:48",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "name": "[Muse] 学习通课堂活动",
+   "time": "课表",
+   "status": "doing",
+   "note": "12-14至18已排"
+  },
+  {
+   "name": "[Muse] 小补AI网站维护",
+   "time": "持续",
+   "status": "doing",
+   "note": "在线"
+  },
+  {
+   "name": "[Muse] Muse同步备份",
+   "time": "23:30",
+   "status": "pending",
+   "note": ""
+  },
+  {
+   "name": "[Muse] GitHub教师认证重申",
+   "time": "待提交",
+   "status": "pending",
+   "note": "材料已备"
+  }
+ ]
+}
