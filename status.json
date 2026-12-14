@@ -21,8 +21,8 @@
     },
     {
       "name": "[Muse] linux.do每日巡检",
-      "note": "",
-      "status": "pending",
+      "note": "00:00场已完成：读50帖、赞5/5、精选5条已发QQ；余08/12/19三场",
+      "status": "doing",
       "time": "00/08/12/19"
     },
     {
@@ -74,5 +74,5 @@
       "time": "审核中"
     }
   ],
-  "updated": "00:10"
+  "updated": "02:09"
 }
