@@ -1,58 +1,58 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "tasks": [
     {
       "name": "[Muse] 科研论文每日追踪",
-      "note": "新增6篇，笔记与3篇OA PDF已推research仓库",
-      "status": "done",
+      "note": "",
+      "status": "pending",
       "time": "07:00"
     },
     {
       "name": "[Muse] QX资源每日推送",
-      "note": "第32批5个解锁重写已推QQ，README已同步",
-      "status": "done",
+      "note": "",
+      "status": "pending",
       "time": "08:00"
     },
     {
       "name": "[Muse] Hawkmail每日检查",
-      "note": "08:00已查，无新邮件",
-      "status": "done",
+      "note": "",
+      "status": "pending",
       "time": "08:00"
     },
     {
       "name": "[Muse] linux.do每日巡检",
-      "note": "四场已完成：各读50帖、赞5/5，精选已推QQ；晚场无新福利站",
-      "status": "done",
+      "note": "",
+      "status": "pending",
       "time": "00/08/12/19"
     },
     {
       "name": "[Muse] NodeLoc每日三场",
-      "note": "三场已完成：读帖12、赞8达上限，声望19、连续15天，汇总与精选已推QQ",
-      "status": "done",
+      "note": "",
+      "status": "pending",
       "time": "08:40/14:40/20:40"
     },
     {
       "name": "[GitHub] 自动签到",
-      "note": "五家全部签到：MCII、windhub、星驰(+300)成功，AgentRouter(+$25)/星见雅(+20.61)云浏览器补签成功",
-      "status": "done",
+      "note": "",
+      "status": "pending",
       "time": "08:35起"
     },
     {
       "name": "[Muse] 投稿状态每日检查",
-      "note": "09:23已查，三篇状态无变化",
-      "status": "done",
+      "note": "",
+      "status": "pending",
       "time": "09:23"
     },
     {
       "name": "[Muse] 宁夏大学博士盯守",
-      "note": "08:48已查，无新通知",
-      "status": "done",
+      "note": "",
+      "status": "pending",
       "time": "08:48"
     },
     {
       "name": "[Muse] 学习通课堂活动",
-      "note": "今日3节课选人/抢答均已手动触发成功（数媒26-2、数媒26-1、动漫26-2）",
-      "status": "done",
+      "note": "",
+      "status": "pending",
       "time": "课表"
     },
     {
@@ -70,9 +70,9 @@
     {
       "name": "[Muse] GitHub教师认证重申",
       "note": "12-13申请已被拒，待决定换证明再申或暂停",
-      "status": "done",
+      "status": "pending",
       "time": "审核中"
     }
   ],
-  "updated": "22:09"
+  "updated": "00:10"
 }
