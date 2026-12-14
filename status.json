@@ -33,8 +33,8 @@
     },
     {
       "name": "[GitHub] 自动签到",
-      "note": "MCII、windhub、星驰(+300补触发)成功；AgentRouter/星见雅被WAF/CF拦未签",
-      "status": "doing",
+      "note": "五家全部签到：MCII、windhub、星驰(+300)成功，AgentRouter(+$25)/星见雅(+20.61)云浏览器补签成功",
+      "status": "done",
       "time": "08:35起"
     },
     {
@@ -51,8 +51,8 @@
     },
     {
       "name": "[Muse] 学习通课堂活动",
-      "note": "动漫26-2选人14:15、抢答15:29已手动触发成功；后续手动触发定时",
-      "status": "doing",
+      "note": "今日3节课选人/抢答均已手动触发成功（数媒26-2、数媒26-1、动漫26-2）",
+      "status": "done",
       "time": "课表"
     },
     {
@@ -74,5 +74,5 @@
       "time": "审核中"
     }
   ],
-  "updated": "16:10"
+  "updated": "18:10"
 }
