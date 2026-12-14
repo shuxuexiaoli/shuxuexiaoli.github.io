@@ -21,37 +21,37 @@
     },
     {
       "name": "[Muse] linux.do每日巡检",
-      "note": "00场已完成：读50帖、赞5/5；08场待汇报，余12/19场",
+      "note": "00/08场已完成：各读50帖、赞5/5，精选已推QQ；余12/19场",
       "status": "doing",
       "time": "00/08/12/19"
     },
     {
       "name": "[Muse] NodeLoc每日三场",
-      "note": "",
-      "status": "pending",
+      "note": "早场已签到，声望19、连续15天，读4帖赞3；余14:40/20:40场",
+      "status": "doing",
       "time": "08:40/14:40/20:40"
     },
     {
       "name": "[GitHub] 自动签到",
-      "note": "",
-      "status": "pending",
+      "note": "MCII、windhub成功；星驰失败待兜底，AgentRouter/星见雅尚未运行",
+      "status": "doing",
       "time": "08:35起"
     },
     {
       "name": "[Muse] 投稿状态每日检查",
-      "note": "",
-      "status": "pending",
+      "note": "09:23已查，三篇状态无变化",
+      "status": "done",
       "time": "09:23"
     },
     {
       "name": "[Muse] 宁夏大学博士盯守",
-      "note": "",
-      "status": "pending",
+      "note": "08:48已查，无新通知",
+      "status": "done",
       "time": "08:48"
     },
     {
       "name": "[Muse] 学习通课堂活动",
-      "note": "第16周课表进行中",
+      "note": "第16周课表进行中；数媒26-2选人已补发，抢答未触发",
       "status": "doing",
       "time": "课表"
     },
@@ -74,5 +74,5 @@
       "time": "审核中"
     }
   ],
-  "updated": "08:09"
+  "updated": "10:09"
 }
