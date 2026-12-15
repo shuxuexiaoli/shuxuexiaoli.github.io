@@ -1,58 +1,58 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "tasks": [
     {
       "name": "[Muse] 科研论文每日追踪",
-      "note": "新增10篇，4篇开放版PDF已校验下载",
-      "status": "done",
+      "note": "",
+      "status": "pending",
       "time": "07:00"
     },
     {
       "name": "[Muse] QX资源每日推送",
-      "note": "第33批5个解锁重写已推QQ，README已同步",
-      "status": "done",
+      "note": "",
+      "status": "pending",
       "time": "08:00"
     },
     {
       "name": "[Muse] Hawkmail每日检查",
-      "note": "08:00检查完成，无新邮件",
-      "status": "done",
+      "note": "",
+      "status": "pending",
       "time": "08:00"
     },
     {
       "name": "[Muse] linux.do每日巡检",
-      "note": "四场全完成（00/08/12/19各读50帖赞5/5，精选已发QQ）",
-      "status": "done",
+      "note": "00:00深夜场进行中",
+      "status": "doing",
       "time": "00/08/12/19"
     },
     {
       "name": "[Muse] NodeLoc每日三场",
-      "note": "三场全完成，共读12帖赞8人，声望20连续16天",
-      "status": "done",
+      "note": "",
+      "status": "pending",
       "time": "08:40/14:40/20:40"
     },
     {
       "name": "[GitHub] 自动签到",
-      "note": "windhub+$10.46余额$62.92；AgentRouter余额$175；星见雅+1354.39累计3天；MCII/星驰/Tokeness/MengMaAI已签",
-      "status": "done",
+      "note": "",
+      "status": "pending",
       "time": "08:35起"
     },
     {
       "name": "[Muse] 投稿状态每日检查",
-      "note": "09:23检查完成，状态无变化",
-      "status": "done",
+      "note": "",
+      "status": "pending",
       "time": "09:23"
     },
     {
       "name": "[Muse] 宁夏大学博士盯守",
-      "note": "08:48检查完成，无新通知",
-      "status": "done",
+      "note": "",
+      "status": "pending",
       "time": "08:48"
     },
     {
       "name": "[Muse] 学习通课堂活动",
-      "note": "今日两节课已完成，第二节数技26-2（15:50–17:20）抢答已发",
-      "status": "done",
+      "note": "",
+      "status": "pending",
       "time": "课表"
     },
     {
@@ -74,5 +74,5 @@
       "time": "审核中"
     }
   ],
-  "updated": "22:09"
+  "updated": "00:10"
 }
