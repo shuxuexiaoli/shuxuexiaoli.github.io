@@ -3,25 +3,25 @@
   "tasks": [
     {
       "name": "[Muse] 科研论文每日追踪",
-      "note": "",
-      "status": "pending",
+      "note": "今日新增7篇（种群2、数学教学5），3篇OA PDF已入库并推送research仓库",
+      "status": "done",
       "time": "07:00"
     },
     {
       "name": "[Muse] QX资源每日推送",
-      "note": "",
-      "status": "pending",
+      "note": "5个新脚本已推QQ并同步README（链接192→197）",
+      "status": "done",
       "time": "08:00"
     },
     {
       "name": "[Muse] Hawkmail每日检查",
-      "note": "",
-      "status": "pending",
+      "note": "08:00检查完成，登录正常、无新邮件",
+      "status": "done",
       "time": "08:00"
     },
     {
       "name": "[Muse] linux.do每日巡检",
-      "note": "00:00深夜场已完成：读50帖、点赞5/5，精选5条已发QQ；新福利站磐石API已注册余额$30无每日签到；待08/12/19三场",
+      "note": "00:00深夜场已完成（读50帖、点赞5/5、精选已发QQ，磐石API已注册$30）；08:00早场进行中，待12/19两场",
       "status": "doing",
       "time": "00/08/12/19"
     },
@@ -74,5 +74,5 @@
       "time": "审核中"
     }
   ],
-  "updated": "06:09"
+  "updated": "08:10"
 }
