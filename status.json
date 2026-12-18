@@ -1,58 +1,58 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "tasks": [
     {
       "name": "[Muse] 科研论文每日追踪",
-      "note": "今日新增7篇（种群2、数学教学5），3篇OA PDF已入库并推送research仓库",
-      "status": "done",
+      "note": "",
+      "status": "pending",
       "time": "07:00"
     },
     {
       "name": "[Muse] QX资源每日推送",
-      "note": "5个新脚本已推QQ并同步README（链接192→197）",
-      "status": "done",
+      "note": "",
+      "status": "pending",
       "time": "08:00"
     },
     {
       "name": "[Muse] Hawkmail每日检查",
-      "note": "08:00检查完成，登录正常、无新邮件",
-      "status": "done",
+      "note": "",
+      "status": "pending",
       "time": "08:00"
     },
     {
       "name": "[Muse] linux.do每日巡检",
-      "note": "00/08/12三场完成（各读50帖、点赞5/5、精选已发QQ）；19:00晚场Turnstile验证失败只读2帖已报QQ，19:28复查登录正常后老师下令续跑，截至22:09未见完成汇报",
+      "note": "00:00深夜场巡检进行中",
       "status": "doing",
       "time": "00/08/12/19"
     },
     {
       "name": "[Muse] NodeLoc每日三场",
-      "note": "三场完成，声望23（白银、距黄金177）、连续19天，全天读12帖赞8人，每日任务完成，汇总与5篇精选已发QQ",
-      "status": "done",
+      "note": "",
+      "status": "pending",
       "time": "08:40/14:40/20:40"
     },
     {
       "name": "[GitHub] 自动签到",
-      "note": "08:50 AgentRouter +$25至$250、星见雅验证码未签；10:00电脑浏览器签成4家（Tokeness/MengMaAI ¥506/GLaDOS/YisamaAPI），91Token滑块未过待本人拖一次；NBAPI已登录（余额$28、今日已签）并加入08:50云浏览器签到轮",
-      "status": "doing",
+      "note": "",
+      "status": "pending",
       "time": "08:35起"
     },
     {
       "name": "[Muse] 投稿状态每日检查",
-      "note": "09:23检查完成，未报新变化",
-      "status": "done",
+      "note": "",
+      "status": "pending",
       "time": "09:23"
     },
     {
       "name": "[Muse] 宁夏大学博士盯守",
-      "note": "08:48检查完成，无新通知（最新仍2026-07-01体检通知）",
-      "status": "done",
+      "note": "",
+      "status": "pending",
       "time": "08:48"
     },
     {
       "name": "[Muse] 学习通课堂活动",
-      "note": "数技26-2仓库schedule四时点全未投递，仅抢答手动触发成功；12:47已恢复16个手动触发定时（仓库定时作备份），首跑12-21周一",
-      "status": "done",
+      "note": "周末无课，手动触发定时首跑12-21周一",
+      "status": "pending",
       "time": "课表"
     },
     {
@@ -69,10 +69,10 @@
     },
     {
       "name": "[Muse] GitHub教师认证重申",
-      "note": "12-13申请已被拒，待决定换证明再申或暂停",
+      "note": "12-13申请已被拒，在职证明草稿已备，待学校盖章后重申",
       "status": "pending",
       "time": "审核中"
     }
   ],
-  "updated": "22:12"
+  "updated": "00:10"
 }
