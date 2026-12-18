@@ -21,7 +21,7 @@
     },
     {
       "name": "[Muse] linux.do每日巡检",
-      "note": "00/08/12三场均完成（各读50帖、点赞5/5、精选已发QQ）；午场NBAPI需信任等级3未注册，ikuuu限时订阅已解码发QQ，待19:00晚场",
+      "note": "00/08/12三场完成（各读50帖、点赞5/5、精选已发QQ）；19:00晚场Turnstile验证失败只读2帖已报QQ，19:28复查登录正常，老师下令续跑晚场、进行中",
       "status": "doing",
       "time": "00/08/12/19"
     },
@@ -33,7 +33,7 @@
     },
     {
       "name": "[GitHub] 自动签到",
-      "note": "08:50 AgentRouter +$25至$250、星见雅验证码未签；10:00电脑浏览器签成4家（Tokeness/MengMaAI ¥506/GLaDOS/YisamaAPI），91Token滑块未过待本人拖一次",
+      "note": "08:50 AgentRouter +$25至$250、星见雅验证码未签；10:00电脑浏览器签成4家（Tokeness/MengMaAI ¥506/GLaDOS/YisamaAPI），91Token滑块未过待本人拖一次；NBAPI已登录（余额$28、今日已签）并加入08:50云浏览器签到轮",
       "status": "doing",
       "time": "08:35起"
     },
@@ -74,5 +74,5 @@
       "time": "审核中"
     }
   ],
-  "updated": "18:09"
+  "updated": "20:09"
 }
