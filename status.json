@@ -3,25 +3,25 @@
   "tasks": [
     {
       "name": "[Muse] 科研论文每日追踪",
-      "note": "",
-      "status": "pending",
+      "note": "07:00场新增7篇已暂存，待确认后推送仓库",
+      "status": "doing",
       "time": "07:00"
     },
     {
       "name": "[Muse] QX资源每日推送",
-      "note": "",
-      "status": "pending",
+      "note": "5条解锁重写已发QQ，README已同步",
+      "status": "done",
       "time": "08:00"
     },
     {
       "name": "[Muse] Hawkmail每日检查",
-      "note": "",
-      "status": "pending",
+      "note": "新邮件1封营销邮件，已汇总发QQ",
+      "status": "done",
       "time": "08:00"
     },
     {
       "name": "[Muse] linux.do每日巡检",
-      "note": "00:00深夜场已完成：读50帖、点赞5个，精选5条已发QQ；余08/12/19三场",
+      "note": "00:00场完成；08:00场Turnstile验证失败，读1帖点赞0，异常已发QQ",
       "status": "doing",
       "time": "00/08/12/19"
     },
@@ -74,5 +74,5 @@
       "time": "审核中"
     }
   ],
-  "updated": "06:09"
+  "updated": "08:09"
 }
