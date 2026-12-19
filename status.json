@@ -1,78 +1,78 @@
 {
-  "date": "2026-12-19",
-  "tasks": [
-    {
-      "name": "[Muse] 科研论文每日追踪",
-      "note": "新增7篇，3篇OA PDF已入库research仓库并推送（9ccc5f0）",
-      "status": "done",
-      "time": "07:00"
-    },
-    {
-      "name": "[Muse] QX资源每日推送",
-      "note": "5条解锁重写已发QQ，README已同步",
-      "status": "done",
-      "time": "08:00"
-    },
-    {
-      "name": "[Muse] Hawkmail每日检查",
-      "note": "新邮件1封营销邮件，已汇总发QQ",
-      "status": "done",
-      "time": "08:00"
-    },
-    {
-      "name": "[Muse] linux.do每日巡检",
-      "note": "四场完成：读200帖、赞20、精选发QQ；InitAPI已注册",
-      "status": "done",
-      "time": "00/08/12/19"
-    },
-    {
-      "name": "[Muse] NodeLoc每日三场",
-      "note": "三场完成：全天读14帖赞8人达上限，声望24、连续20天、能量377，精选已发QQ",
-      "status": "done",
-      "time": "08:40/14:40/20:40"
-    },
-    {
-      "name": "[GitHub] 自动签到",
-      "note": "云签三家、本机五家与TG已签；仓库windhub/MCII/星驰未见今日回执，待确认",
-      "status": "doing",
-      "time": "08:35起"
-    },
-    {
-      "name": "[Muse] 投稿状态每日检查",
-      "note": "09:23检查完成，无状态变化汇报",
-      "status": "done",
-      "time": "09:23"
-    },
-    {
-      "name": "[Muse] 宁夏大学博士盯守",
-      "note": "08:48检查完成，无新通知",
-      "status": "done",
-      "time": "08:48"
-    },
-    {
-      "name": "[Muse] 学习通课堂活动",
-      "note": "周末无课，手动触发定时首跑12-21周一",
-      "status": "pending",
-      "time": "课表"
-    },
-    {
-      "name": "[Muse] 小补AI网站维护",
-      "note": "在线维护中，留言巡检无待回复",
-      "status": "doing",
-      "time": "持续"
-    },
-    {
-      "name": "[Muse] Muse同步备份",
-      "note": "",
-      "status": "pending",
-      "time": "23:30"
-    },
-    {
-      "name": "[Muse] GitHub教师认证重申",
-      "note": "12-13申请已被拒，在职证明草稿已备，待学校盖章后重申",
-      "status": "pending",
-      "time": "审核中"
-    }
-  ],
-  "updated": "22:10"
+    "date": "2026-12-20",
+    "tasks": [
+        {
+            "name": "[Muse] 科研论文每日追踪",
+            "note": "今日07:00待执行",
+            "status": "pending",
+            "time": "07:00"
+        },
+        {
+            "name": "[Muse] QX资源每日推送",
+            "note": "今日08:00待执行",
+            "status": "pending",
+            "time": "08:00"
+        },
+        {
+            "name": "[Muse] Hawkmail每日检查",
+            "note": "今日08:00待执行",
+            "status": "pending",
+            "time": "08:00"
+        },
+        {
+            "name": "[Muse] linux.do每日巡检",
+            "note": "今日四场待执行",
+            "status": "pending",
+            "time": "00/08/12/19"
+        },
+        {
+            "name": "[Muse] NodeLoc每日三场",
+            "note": "今日三场待执行，声望24、连续20天",
+            "status": "pending",
+            "time": "08:40/14:40/20:40"
+        },
+        {
+            "name": "[GitHub] 自动签到",
+            "note": "今日各路线签到待执行",
+            "status": "pending",
+            "time": "08:35起"
+        },
+        {
+            "name": "[Muse] 投稿状态每日检查",
+            "note": "今日待检查",
+            "status": "pending",
+            "time": "09:23"
+        },
+        {
+            "name": "[Muse] 宁夏大学博士盯守",
+            "note": "今日08:48待检查",
+            "status": "pending",
+            "time": "08:48"
+        },
+        {
+            "name": "[Muse] 学习通课堂活动",
+            "note": "周日无课，手动触发定时首跑12-21周一",
+            "status": "pending",
+            "time": "课表"
+        },
+        {
+            "name": "[Muse] 小补AI网站维护",
+            "note": "在线维护中",
+            "status": "doing",
+            "time": "持续"
+        },
+        {
+            "name": "[Muse] Muse同步备份",
+            "note": "今晚23:30待执行",
+            "status": "pending",
+            "time": "23:30"
+        },
+        {
+            "name": "[Muse] GitHub教师认证重申",
+            "note": "在职证明草稿已备，待学校盖章后重申",
+            "status": "pending",
+            "time": "审核中"
+        }
+    ],
+    "updated": "00:10"
 }
