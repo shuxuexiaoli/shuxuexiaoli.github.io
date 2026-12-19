@@ -21,32 +21,32 @@
     },
     {
       "name": "[Muse] linux.do每日巡检",
-      "note": "00:00场完成；08:00场Turnstile验证失败，读1帖点赞0，异常已发QQ",
+      "note": "00:00与08:00补看均完成（各50帖、赞5、精选发QQ），待12:00/19:00场",
       "status": "doing",
       "time": "00/08/12/19"
     },
     {
       "name": "[Muse] NodeLoc每日三场",
-      "note": "",
-      "status": "pending",
+      "note": "早场签到完成，声望24、连续20天、读6帖赞3人，待午/晚场",
+      "status": "doing",
       "time": "08:40/14:40/20:40"
     },
     {
       "name": "[GitHub] 自动签到",
-      "note": "",
-      "status": "pending",
+      "note": "08:50云签AgentRouter、NBAPI已签，星见雅验证失败；仓库签到待兜底确认",
+      "status": "doing",
       "time": "08:35起"
     },
     {
       "name": "[Muse] 投稿状态每日检查",
-      "note": "",
-      "status": "pending",
+      "note": "09:23检查完成，无状态变化汇报",
+      "status": "done",
       "time": "09:23"
     },
     {
       "name": "[Muse] 宁夏大学博士盯守",
-      "note": "",
-      "status": "pending",
+      "note": "08:48检查完成，无新通知",
+      "status": "done",
       "time": "08:48"
     },
     {
@@ -57,7 +57,7 @@
     },
     {
       "name": "[Muse] 小补AI网站维护",
-      "note": "在线维护中",
+      "note": "在线维护中，留言巡检无待回复",
       "status": "doing",
       "time": "持续"
     },
@@ -74,5 +74,5 @@
       "time": "审核中"
     }
   ],
-  "updated": "08:09"
+  "updated": "10:10"
 }
