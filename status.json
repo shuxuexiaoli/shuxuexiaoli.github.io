@@ -3,20 +3,20 @@
     "tasks": [
         {
             "name": "[Muse] 科研论文每日追踪",
-            "note": "今日07:00待执行",
-            "status": "pending",
+            "note": "今日新增9篇（种群4、教学5），4篇OA PDF入库，提交54024d0",
+            "status": "done",
             "time": "07:00"
         },
         {
             "name": "[Muse] QX资源每日推送",
-            "note": "今日08:00待执行",
-            "status": "pending",
+            "note": "第三十八批5个脚本已推QQ，README同步提交c09916b",
+            "status": "done",
             "time": "08:00"
         },
         {
             "name": "[Muse] Hawkmail每日检查",
-            "note": "今日08:00待执行",
-            "status": "pending",
+            "note": "新邮件1封：GitHub Education无法核实学术身份，已推QQ",
+            "status": "done",
             "time": "08:00"
         },
         {
@@ -69,10 +69,10 @@
         },
         {
             "name": "[Muse] GitHub教师认证重申",
-            "note": "在职证明草稿已备，待学校盖章后重申",
+            "note": "12-19提交材料仍无法核实，待修正后重申",
             "status": "pending",
             "time": "审核中"
         }
     ],
-    "updated": "06:09"
+    "updated": "08:09"
 }
