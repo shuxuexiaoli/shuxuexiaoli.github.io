@@ -1,57 +1,57 @@
 {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "tasks": [
         {
             "name": "[Muse] 科研论文每日追踪",
-            "note": "今日新增9篇（种群4、教学5），4篇OA PDF入库，提交54024d0",
-            "status": "done",
+            "note": "今日07:00待执行",
+            "status": "pending",
             "time": "07:00"
         },
         {
             "name": "[Muse] QX资源每日推送",
-            "note": "第三十八批5个脚本已推QQ，README同步提交c09916b",
-            "status": "done",
+            "note": "今日08:00待执行",
+            "status": "pending",
             "time": "08:00"
         },
         {
             "name": "[Muse] Hawkmail每日检查",
-            "note": "新邮件1封：GitHub Education无法核实学术身份，已推QQ",
-            "status": "done",
+            "note": "今日08:00待检查",
+            "status": "pending",
             "time": "08:00"
         },
         {
             "name": "[Muse] linux.do每日巡检",
-            "note": "四场全完成：深夜/早/午/晚各读50帖赞5人、精选已发QQ；崇澈Api授权被用户组拦未注册",
-            "status": "done",
+            "note": "深夜场进行中，今日四场待完成",
+            "status": "doing",
             "time": "00/08/12/19"
         },
         {
             "name": "[Muse] NodeLoc每日三场",
-            "note": "三场全完成：全天读12帖赞8人达上限，声望25、连续21天、能量392、排行3745，精选已发QQ",
-            "status": "done",
+            "note": "今日08:40首场待执行",
+            "status": "pending",
             "time": "08:40/14:40/20:40"
         },
         {
             "name": "[GitHub] 自动签到",
-            "note": "AgentRouter已签+$25，本机Tokeness/GLaDOS/YisamaAPI/91Token已补签；星见雅验证失败、NBAPI无法访问、MengMaAI未签成待老师登录",
-            "status": "doing",
+            "note": "今日签到待执行",
+            "status": "pending",
             "time": "08:35起"
         },
         {
             "name": "[Muse] 投稿状态每日检查",
-            "note": "今日09:23已检查，无变化汇报",
-            "status": "done",
+            "note": "今日待检查",
+            "status": "pending",
             "time": "09:23"
         },
         {
             "name": "[Muse] 宁夏大学博士盯守",
-            "note": "今日08:48已检查，无新通知汇报",
-            "status": "done",
+            "note": "今日08:48待检查",
+            "status": "pending",
             "time": "08:48"
         },
         {
             "name": "[Muse] 学习通课堂活动",
-            "note": "周日无课，手动触发定时首跑12-21周一",
+            "note": "手动触发定时首跑今日08:45数媒26-2签到",
             "status": "pending",
             "time": "课表"
         },
@@ -74,5 +74,5 @@
             "time": "审核中"
         }
     ],
-    "updated": "22:09"
+    "updated": "00:09"
 }
