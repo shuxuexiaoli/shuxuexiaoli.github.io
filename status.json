@@ -21,7 +21,7 @@
         },
         {
             "name": "[Muse] linux.do每日巡检",
-            "note": "深夜场与早场已完成：各读50帖赞5人、精选已发QQ；午/晚场待执行",
+            "note": "深夜场与早场已完成：各读50帖赞5人、精选已发QQ；午场12:00执行中，晚场待执行",
             "status": "doing",
             "time": "00/08/12/19"
         },
@@ -33,7 +33,7 @@
         },
         {
             "name": "[GitHub] 自动签到",
-            "note": "AgentRouter已签+$25；星见雅验证失败、NBAPI无法访问，本机五家插件未附着未签待补",
+            "note": "AgentRouter已签+$25，本机Tokeness/GLaDOS/YisamaAPI/91Token已补签；星见雅验证失败、NBAPI无法访问、MengMaAI未签成待老师登录",
             "status": "doing",
             "time": "08:35起"
         },
@@ -74,5 +74,5 @@
             "time": "审核中"
         }
     ],
-    "updated": "10:10"
+    "updated": "12:09"
 }
