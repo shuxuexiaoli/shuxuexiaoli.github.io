@@ -27,13 +27,13 @@
         },
         {
             "name": "[Muse] NodeLoc每日三场",
-            "note": "早/午场已跑，午场读4赞3声望26连续22天；晚场20:40待跑",
-            "status": "doing",
+            "note": "三场完成，全天读12帖赞8人，声望26连续22天，精选已发QQ",
+            "status": "done",
             "time": "08:40/14:40/20:40"
         },
         {
             "name": "[GitHub] 自动签到",
-            "note": "云签AgentRouter+$25、NBAPI+$10，星见雅未签；本机补签六家完成，Yisama维护排20:30重试",
+            "note": "云签AgentRouter+$25、NBAPI+$10，星见雅未签；本机六家补签完成，Yisama维护+20:30重试插件未联通未签",
             "status": "doing",
             "time": "08:35起"
         },
@@ -74,5 +74,5 @@
             "time": "审核中"
         }
     ],
-    "updated": "20:09"
+    "updated": "22:09"
 }
