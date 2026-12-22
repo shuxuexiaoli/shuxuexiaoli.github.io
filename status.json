@@ -33,7 +33,7 @@
         },
         {
             "name": "[GitHub] 自动签到",
-            "note": "云端AgentRouter/NBAPI已签、星见雅未签；本机七家插件未附着未签待补",
+            "note": "云端AgentRouter/NBAPI已签、星见雅未签；本机七家已补签完成，TG Promote/Satu已签",
             "status": "doing",
             "time": "08:35起"
         },
@@ -51,8 +51,8 @@
         },
         {
             "name": "[Muse] 学习通课堂活动",
-            "note": "周二动漫26-1(3-4节)、数技26-2(7-8节)，仓库定时单跑待确认",
-            "status": "pending",
+            "note": "动漫26-1上午签到/选人/抢答漏发、讨论已发出；下午数技26-2(7-8节)待完成，16个手动定时已恢复",
+            "status": "doing",
             "time": "课表"
         },
         {
@@ -74,5 +74,5 @@
             "time": "审核中"
         }
     ],
-    "updated": "10:10"
+    "updated": "12:09"
 }
