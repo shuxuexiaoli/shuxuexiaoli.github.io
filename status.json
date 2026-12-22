@@ -1,58 +1,58 @@
 {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "tasks": [
         {
             "name": "[Muse] 科研论文每日追踪",
-            "note": "今日新增9篇（种群4、教学5），4篇OA PDF已下载，笔记已推送research仓库",
-            "status": "done",
+            "note": "今日07:00待执行",
+            "status": "pending",
             "time": "07:00"
         },
         {
             "name": "[Muse] QX资源每日推送",
-            "note": "第四十批5条重写已发QQ，README已同步",
-            "status": "done",
+            "note": "今日08:00待推送",
+            "status": "pending",
             "time": "08:00"
         },
         {
             "name": "[Muse] Hawkmail每日检查",
-            "note": "08:00检查完成，无新邮件",
-            "status": "done",
+            "note": "今日08:00待检查",
+            "status": "pending",
             "time": "08:00"
         },
         {
             "name": "[Muse] linux.do每日巡检",
-            "note": "早/午/晚场均读50/50、赞5/5，精选已发QQ；深夜场读10/50、赞3/5剩余待补",
+            "note": "今日四场，深夜场进行中",
             "status": "doing",
             "time": "00/08/12/19"
         },
         {
             "name": "[Muse] NodeLoc每日三场",
-            "note": "三场完成，今日累计读12帖、赞8人，声望27、连续23天，全天汇报与精选已发QQ",
-            "status": "done",
+            "note": "今日三场待执行",
+            "status": "pending",
             "time": "08:40/14:40/20:40"
         },
         {
             "name": "[GitHub] 自动签到",
-            "note": "云端AgentRouter/NBAPI已签、星见雅未签；本机七家与TG已补签，RunToken已签+$0.0652",
-            "status": "doing",
+            "note": "今日签到待执行",
+            "status": "pending",
             "time": "08:35起"
         },
         {
             "name": "[Muse] 投稿状态每日检查",
-            "note": "今日09:23检查完成，未见新变化",
-            "status": "done",
+            "note": "今日待检查",
+            "status": "pending",
             "time": "09:23"
         },
         {
             "name": "[Muse] 宁夏大学博士盯守",
-            "note": "今日08:48检查完成，无新通知",
-            "status": "done",
+            "note": "今日08:48待检查",
+            "status": "pending",
             "time": "08:48"
         },
         {
             "name": "[Muse] 学习通课堂活动",
-            "note": "动漫26-1上午签到/选人/抢答漏发、讨论已发出；数技26-2四项活动已全部发出，今日活动结束",
-            "status": "done",
+            "note": "今日课表活动待发布",
+            "status": "pending",
             "time": "课表"
         },
         {
@@ -69,10 +69,10 @@
         },
         {
             "name": "[Muse] GitHub教师认证重申",
-            "note": "12-19提交材料仍无法核实，待修正后重申",
+            "note": "待修正材料后重申",
             "status": "pending",
             "time": "审核中"
         }
     ],
-    "updated": "22:09"
+    "updated": "00:09"
 }
