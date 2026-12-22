@@ -21,7 +21,7 @@
         },
         {
             "name": "[Muse] linux.do每日巡检",
-            "note": "深夜场读10/50、赞3/5待补；早场读50/50、赞5/5，午/晚场待完成",
+            "note": "深夜场读10/50、赞3/5待补；早/午场均读50/50、赞5/5，晚场待完成",
             "status": "doing",
             "time": "00/08/12/19"
         },
@@ -33,7 +33,7 @@
         },
         {
             "name": "[GitHub] 自动签到",
-            "note": "云端AgentRouter/NBAPI已签、星见雅未签；本机七家已补签完成，TG Promote/Satu已签",
+            "note": "云端AgentRouter/NBAPI已签、星见雅未签；本机七家与TG已补签，RunToken今日未签待重填凭据",
             "status": "doing",
             "time": "08:35起"
         },
@@ -74,5 +74,5 @@
             "time": "审核中"
         }
     ],
-    "updated": "12:09"
+    "updated": "14:09"
 }
