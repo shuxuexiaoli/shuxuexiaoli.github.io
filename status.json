@@ -1,57 +1,57 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "tasks": [
     {
       "name": "[Muse] 科研论文每日追踪",
-      "note": "新增10篇（种群5、教学5），7份开放PDF已推送research仓库",
-      "status": "done",
+      "note": "07:00待执行",
+      "status": "pending",
       "time": "07:00"
     },
     {
       "name": "[Muse] QX资源每日推送",
-      "note": "第四十四批5条已推QQ并同步README",
-      "status": "done",
+      "note": "08:00待执行",
+      "status": "pending",
       "time": "08:00"
     },
     {
       "name": "[Muse] Hawkmail每日检查",
-      "note": "08:00已查，无新邮件",
-      "status": "done",
+      "note": "08:00待检查",
+      "status": "pending",
       "time": "08:00"
     },
     {
       "name": "[Muse] linux.do每日巡检",
-      "note": "四场均读50/50赞5/5未回复，精选已发QQ，新注册KeSearch",
-      "status": "done",
+      "note": "深夜场待汇报，早/午/晚场待",
+      "status": "pending",
       "time": "00/08/12/19"
     },
     {
       "name": "[Muse] NodeLoc每日三场",
-      "note": "三场全完成，全天读12帖赞8人，声望31连续27天，QQ汇报与精选已发",
-      "status": "done",
+      "note": "08:40/14:40/20:40待执行",
+      "status": "pending",
       "time": "08:40/14:40/20:40"
     },
     {
       "name": "[GitHub] 自动签到",
-      "note": "仓库自动签结果待确认（08:52主跑/10:52兜底未见汇报）",
+      "note": "仓库自动签待执行/待确认",
       "status": "pending",
       "time": "08:35起"
     },
     {
       "name": "[Muse] 投稿状态每日检查",
-      "note": "09:23已检查",
-      "status": "done",
+      "note": "09:23待检查",
+      "status": "pending",
       "time": "09:23"
     },
     {
       "name": "[Muse] 宁夏大学博士盯守",
-      "note": "08:48已检查，无新通知汇报",
-      "status": "done",
+      "note": "08:48待检查",
+      "status": "pending",
       "time": "08:48"
     },
     {
       "name": "[Muse] 学习通课堂活动",
-      "note": "今日周六，暂无课堂活动待发记录",
+      "note": "今日周日，暂无课堂活动待发记录",
       "status": "pending",
       "time": "课表"
     },
@@ -74,5 +74,5 @@
       "time": "审核中"
     }
   ],
-  "updated": "22:09"
+  "updated": "00:10"
 }
