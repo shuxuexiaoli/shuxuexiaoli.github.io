@@ -21,20 +21,20 @@
     },
     {
       "name": "[Muse] linux.do每日巡检",
-      "note": "深夜场50/50赞5/5，余三场待巡",
+      "note": "深夜+早场各50/50赞5/5，午晚场待巡",
       "status": "doing",
       "time": "00/08/12/19"
     },
     {
       "name": "[Muse] NodeLoc每日三场",
-      "note": "今日三场待执行",
-      "status": "pending",
+      "note": "早场已签读4赞3声望50，午晚场待执行",
+      "status": "doing",
       "time": "08:40/14:40/20:40"
     },
     {
       "name": "[GitHub] 自动签到",
-      "note": "今日待签到",
-      "status": "pending",
+      "note": "云端4/6签成，本机七家未执行待补签",
+      "status": "doing",
       "time": "08:35起"
     },
     {
@@ -74,5 +74,5 @@
       "time": "审核中"
     }
   ],
-  "updated": "08:10"
+  "updated": "10:10"
 }
