@@ -3,20 +3,20 @@
   "tasks": [
     {
       "name": "[Muse] 科研论文每日追踪",
-      "note": "今日07:00待执行",
-      "status": "pending",
+      "note": "今日新增9篇，OA PDF已下载7篇",
+      "status": "done",
       "time": "07:00"
     },
     {
       "name": "[Muse] QX资源每日推送",
-      "note": "今日08:00待执行",
-      "status": "pending",
+      "note": "第四十八批已推QQ并同步仓库",
+      "status": "done",
       "time": "08:00"
     },
     {
       "name": "[Muse] Hawkmail每日检查",
-      "note": "今日08:00待检查",
-      "status": "pending",
+      "note": "今日已检查，无新邮件",
+      "status": "done",
       "time": "08:00"
     },
     {
@@ -74,5 +74,5 @@
       "time": "审核中"
     }
   ],
-  "updated": "06:09"
+  "updated": "08:10"
 }
