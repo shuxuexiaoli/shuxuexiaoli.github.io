@@ -21,7 +21,7 @@
     },
     {
       "name": "[Muse] linux.do每日巡检",
-      "note": "深夜+早场各50/50赞5/5，午晚场待巡",
+      "note": "深夜+早场各50/50赞5/5，午场巡检中，晚场待巡",
       "status": "doing",
       "time": "00/08/12/19"
     },
@@ -33,26 +33,26 @@
     },
     {
       "name": "[GitHub] 自动签到",
-      "note": "云端4/6签成，本机七家未执行待补签",
+      "note": "云端4/6签成（星见雅/RunToken未签），本机六家已补签，TG未签",
       "status": "doing",
       "time": "08:35起"
     },
     {
       "name": "[Muse] 投稿状态每日检查",
-      "note": "今日待检查",
-      "status": "pending",
+      "note": "今日已检查",
+      "status": "done",
       "time": "09:23"
     },
     {
       "name": "[Muse] 宁夏大学博士盯守",
-      "note": "今日待检查",
-      "status": "pending",
+      "note": "今日已检查",
+      "status": "done",
       "time": "08:48"
     },
     {
       "name": "[Muse] 学习通课堂活动",
-      "note": "今日按课表待发布",
-      "status": "pending",
+      "note": "上午签到等活动已发，10:00动漫26-2主题讨论卡住未发待决定",
+      "status": "doing",
       "time": "课表"
     },
     {
@@ -74,5 +74,5 @@
       "time": "审核中"
     }
   ],
-  "updated": "10:10"
+  "updated": "12:10"
 }
